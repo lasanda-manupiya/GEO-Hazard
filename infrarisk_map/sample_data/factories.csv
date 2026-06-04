@@ -1,0 +1,2 @@
+id,name,type,latitude,longitude,status,owner,capacity,condition,last_inspection,risk_category
+FAC-001,Colne Valley Components,factory,51.64830,-0.38980,operational,Colne Manufacturing Ltd,180,fair,2025-12-16,industrial

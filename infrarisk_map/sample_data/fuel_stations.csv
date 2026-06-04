@@ -1,0 +1,3 @@
+id,name,type,latitude,longitude,status,owner,capacity,condition,last_inspection,risk_category
+FUEL-001,Watford Junction Petrol Station,petrol,51.66345,-0.39810,open,Example Fuels Ltd,60000,good,2026-03-03,hazardous_material
+FUEL-002,Lower High Street Fuel Stop,gas_station,51.64710,-0.39630,open,Demo Energy Retail,45000,fair,2026-01-29,hazardous_material

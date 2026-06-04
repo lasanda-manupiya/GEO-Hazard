@@ -1,0 +1,7 @@
+id,name,type,latitude,longitude,status,owner,capacity,condition,last_inspection,risk_category
+SCH-001,Cassiobury Primary School,school,51.65955,-0.41615,open,Watford Borough Council,420,good,2026-02-12,community
+SCH-002,Watford Central Academy,secondary_school,51.65520,-0.39735,open,Academy Trust,900,fair,2025-11-05,community
+HOS-001,Watford Community Hospital,hospital,51.65375,-0.40380,open,NHS,120,good,2026-01-18,critical_service
+SUB-001,Lower High Street Substation,substation,51.64640,-0.39590,active,Regional Power Networks,25,good,2025-10-21,critical_utility
+RES-001,Waterfields Residential Block,residential,51.65610,-0.39910,occupied,Private,80,fair,2025-09-14,residential
+BLD-001,Queens Road Apartments,building,51.65780,-0.40120,occupied,Housing Association,65,good,2025-12-08,residential
